@@ -17,7 +17,7 @@
 <body>
   <div id="wait">PirDebts…</div>
   <!-- Sostituisci l'URL qui sotto con quello della tua app web (finisce con /exec) -->
-  <iframe id="app" src="INCOLLA-QUI-URL-EXEC" allow="clipboard-write"></iframe>
+  <iframe id="app" src="https://script.google.com/macros/s/AKfycbxlmHwwRKBeGejJYNfBTN3-aC3nnrt100trLRTdpzzWGouTG0UENFNhucj8ob_pFAzI/exec" allow="clipboard-write"></iframe>
   <script>
     function ready() { var w = document.getElementById('wait'); w.style.opacity = 0; setTimeout(function () { w.remove(); }, 300); }
     window.addEventListener('message', function (e) { if (e.data === 'pirdebts-ready') ready(); });
